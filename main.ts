@@ -598,7 +598,7 @@ function solveAxis(startCube, budget, best, axisCap, invMap) {
 
 // ------------------------------------------------------------ one cube
 
-const NODES_PER_CUBE = 12000000;
+const NODES_PER_CUBE = 1500000;
 
 function solveCube(facelets) {
   // A solved cube needs no moves at all.

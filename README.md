@@ -30,18 +30,18 @@ three ways:
   repeated. Opposite-face moves are tried in one order only, since the
   two orders reach the same cube.
 
-The search is bounded by a fixed node budget (12 million expansions per
+The search is bounded by a fixed node budget (1.5 million expansions per
 cube), never by the clock, so two runs write byte-identical answers.
 
 ## Local result
 
 On the kit's practice set (10 cubes, pars 14 to 16) the solver answers
-all 10 cubes in about 24 seconds of the 60 second wall budget and scores
-663,744 of 1,000,000 with `makefun grade-local`, against 633,258 for the
+all 10 cubes in about 17 seconds of the 60 second wall budget and scores
+636,315 of 1,000,000 with `makefun grade-local`, against 633,258 for the
 single-axis two-phase entry of 6 December and 585,405 for the house
 two-phase 1.0.0 baseline on the same set. It also beats the 6 December
 entry on two independently drawn validation sets of the same shape
-(699,070 and 672,281 against 652,305 and 641,876), so the improvement
+(669,724 and 666,471 against 645,863 and 601,462), so the improvement
 is not fitted to the practice cubes.
 
 ## Run
